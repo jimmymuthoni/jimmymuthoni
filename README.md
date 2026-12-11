@@ -4,7 +4,7 @@
 > Software | DevOps | Cloud
 > Focus: Backend Systems, Cloud Infrastructure, FinTech, Distributed Systems and AI Systems.
 > Currently learning Penetration Testing & Cloud Security.
-> I also love Zig.
+> I love writing Go.
 ```
 
 My portfolio site: https://my-site-henna-six.vercel.app/
